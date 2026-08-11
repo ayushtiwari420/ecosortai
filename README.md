@@ -1,129 +1,65 @@
-# EcoSort AI — Full Stack Project
+# EcoSortAI
 
-## Overview
+An intelligent waste sorting and environmental management solution powered by AI. EcoSortAI helps identify and categorize waste materials for proper recycling and disposal.
 
-EcoSort AI is an AI-powered smart waste segregation and recycling assistant built with React, Vite, Tailwind CSS, Node.js, Express, and Google Gemini Vision API.
+## 🌍 Mission
 
-**Supports UN SDG 12: Responsible Consumption and Production**
+Combat environmental pollution through intelligent waste classification and resource management using machine learning and AI technologies.
 
----
+## 🎯 Features
 
-## Features
+- 🤖 AI-powered waste classification
+- 📸 Image recognition for waste sorting
+- 🌱 Eco-friendly disposal recommendations
+- 📊 Analytics and sorting statistics
+- 🔄 Sustainable resource management
+- 📱 User-friendly interface
 
-- 🔍 **AI Waste Scanner** — Upload or capture waste images for instant Gemini Vision analysis
-- 💬 **AI Chat Assistant** — Natural language waste and recycling Q&A
-- 📊 **Dashboard** — Track scan history, waste statistics, and carbon impact
-- 🌍 **SDG 12 Page** — Educational content about sustainable development
-- 🎯 **Daily Eco Challenges** — Actionable sustainability habits
-- 🏷️ **10 Waste Categories** — Organic, Plastic, Metal, Glass, E-Waste, Hazardous, Medical, Paper, Textile, Mixed
-- 🌙 **Dark Mode** — Premium glass-morphism UI
+## 🛠️ Tech Stack
 
----
+- **Frontend**: JavaScript, React
+- **AI/ML**: Machine Learning models
+- **Integration**: REST APIs for ML services
 
-## Tech Stack
+## 📦 Installation
 
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React 18, Vite 5, Tailwind CSS 3 |
-| Animations | Framer Motion |
-| Charts | Recharts |
-| Icons | React Icons (Remix Icons) |
-| Backend | Node.js, Express.js |
-| AI | Google Gemini 2.5 Flash |
+```bash
+# Clone the repository
+git clone https://github.com/ayushtiwari420/ecosortai.git
 
----
+# Navigate to the project directory
+cd ecosortai
 
-## Project Structure
+# Install dependencies
+npm install
 
-```
-ecosort-ai/
-├── backend/
-│   ├── controllers/         # Route handlers
-│   │   ├── scanController.js
-│   │   ├── chatController.js
-│   │   └── historyController.js
-│   ├── routes/              # Express routes
-│   │   ├── scan.js
-│   │   ├── chat.js
-│   │   └── history.js
-│   ├── services/            # Gemini API integrations
-│   │   ├── geminiVision.js
-│   │   └── geminiChat.js
-│   ├── prompts/             # AI prompt templates
-│   │   └── wasteAnalysis.js
-│   ├── utils/
-│   │   └── historyStore.js  # In-memory history store
-│   ├── server.js
-│   ├── package.json
-│   └── .env.example
-│
-└── frontend/
-    ├── src/
-    │   ├── components/      # Reusable UI components
-    │   │   ├── Navbar.jsx
-    │   │   ├── Footer.jsx
-    │   │   ├── WasteBadge.jsx
-    │   │   ├── EcoScore.jsx
-    │   │   ├── LoadingSpinner.jsx
-    │   │   ├── SkeletonCard.jsx
-    │   │   ├── Disclaimer.jsx
-    │   │   └── AnimatedComponents.jsx
-    │   ├── pages/           # Application pages
-    │   │   ├── Landing.jsx
-    │   │   ├── Scanner.jsx
-    │   │   ├── Result.jsx
-    │   │   ├── ChatAssistant.jsx
-    │   │   ├── Dashboard.jsx
-    │   │   ├── AboutSDG.jsx
-    │   │   └── Contact.jsx
-    │   ├── context/
-    │   │   └── AppContext.jsx
-    │   ├── services/
-    │   │   ├── api.js
-    │   │   └── wasteCategories.js
-    │   ├── App.jsx
-    │   ├── main.jsx
-    │   └── index.css
-    ├── index.html
-    ├── vite.config.js
-    ├── tailwind.config.js
-    └── package.json
+# Start the application
+npm start
 ```
 
----
+## 🚀 Usage
 
-## Waste Categories & Color Legend
+1. Upload or capture an image of the waste item
+2. The AI analyzes the image
+3. Receive classification and disposal recommendations
+4. Track your sorting history
+5. View environmental impact statistics
 
-| Category | Color | Bin |
-|----------|-------|-----|
-| Organic | 🟢 Green | Green/Organic Bin |
-| Plastic | 🔵 Blue | Blue/Recycling Bin |
-| Paper | 🟤 Brown | Brown/Paper Bin |
-| Metal | ⚪ Gray | Gray/Metal Bin |
-| Glass | 🩵 Cyan | Glass Container |
-| Electronic Waste | 🟣 Purple | E-Waste Center |
-| Hazardous Waste | 🔴 Red | Hazardous Facility |
-| Medical Waste | 🔴 Dark Red | Medical Disposal |
-| Textile Waste | 🩷 Pink | Textile Recycling |
-| Mixed Waste | 🟠 Orange | General Waste |
+## 🌟 How It Works
 
----
+- Takes images of waste materials as input
+- Uses trained ML models to classify waste types
+- Provides sorting guidance and environmental benefits
+- Tracks user contributions to sustainability
 
-## Responsible AI Notice
+## 🤝 Contributing
 
-> ⚠️ AI predictions may occasionally be incorrect. Always follow your local municipality's recycling guidelines for confirmed disposal instructions.
+We welcome contributions! Help us make waste management smarter and more sustainable.
 
----
+## 📄 License
 
-## SDG Alignment
-
-EcoSort AI directly supports:
-- **SDG 12.5** — Substantially reduce waste generation through prevention, reduction, recycling and reuse
-- **SDG 12.8** — Ensure people everywhere have relevant information for sustainable development
-- **SDG 13** — Climate action through reduced carbon emissions
+This project is open source and dedicated to environmental sustainability.
 
 ---
 
-## License
-
-MIT License — Free to use, modify, and distribute for educational and commercial purposes.
+**Together for a cleaner planet! 🌍♻️**
